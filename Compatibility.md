@@ -4,11 +4,13 @@ Here is where the compatibility of this plugin is documented. If a plugin is not
 
 Since this plugin targets properties, it should be compatible if placed near the top.
 
+The syntax is customisable so one can change the syntax to make this plugin even more compatible if required.
+
 ## Plugins
 
 ### [postcss-simple-vars]
 
-The _postcss-define-property_ plugin must appear before _postcss-simple-vars_ as the latter will see the use of the `$` as a variable.
+When using the default options, the _postcss-define-property_ plugin must appear before _postcss-simple-vars_ as the latter will see the use of the `$` as a variable.
 
 It will ignore any variables within a custom property definition if they are not parameters. The following is taken from one of the test cases:
 
